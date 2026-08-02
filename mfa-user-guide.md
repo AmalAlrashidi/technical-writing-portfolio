@@ -1,4 +1,4 @@
-# How to Enable Multi-Factor Authentication (MFA)
+# How to Enable Multi-Factor Authentication in GitHub (MFA)
 
 ## Overview
 
